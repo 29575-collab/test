@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TUN Connect | ศูนย์กลางบริการโรงเรียน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">T</div><div><b>TUN Connect</b><small>School Service Portal</small></div></div>
+      <div class="user-card"><div class="avatar" id="avatar">S</div><div><b id="displayName">นักเรียนตัวอย่าง</b><small id="displayRole">Student</small></div></div>
+      <nav id="mainNav">
+        <button class="nav-link active" data-page="home">⌂ <span>หน้าหลัก</span></button>
+        <button class="nav-link" data-page="teachers">♧ <span>ติดต่อครู</span></button>
+        <button class="nav-link" data-page="requests">▤ <span>คำร้องออกนอกโรงเรียน</span></button>
+        <button class="nav-link" data-page="calendar">▦ <span>ปฏิทินกิจกรรม</span></button>
+        <button class="nav-link" data-page="news">▣ <span>ข่าวประชาสัมพันธ์</span></button>
+        <button class="nav-link admin-only hidden" data-page="admin">⚙ <span>จัดการระบบ (Admin)</span></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> ระบบตัวอย่างสำหรับทดลองใช้งาน</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><small>โรงเรียน / TUN Connect</small><h1 id="pageTitle">หน้าหลัก</h1></div><button class="outline-btn" id="switchUser">เปลี่ยนผู้ใช้</button></header>
+      <section id="pageContent"></section>
+      <footer> TUN Connect · ต้นแบบโครงงานเว็บไซต์โรงเรียน</footer>
+    </main>
+  </div>
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal login-box">
+      <div class="brand big"><div class="brand-mark">T</div><div><b>TUN Connect</b><small>เชื่อมต่อนักเรียน ครู และโรงเรียน</small></div></div>
+      <h2>เข้าสู่ระบบทดลอง</h2>
+      <p class="muted">เลือกบทบาทเพื่อทดลองใช้งานต้นแบบ</p>
+      <label>ชื่อที่ใช้แสดง</label><input id="loginName" value="นักเรียนตัวอย่าง" placeholder="กรอกชื่อ">
+      <label>บทบาทผู้ใช้</label>
+      <select id="loginRole"><option value="student">นักเรียน (Student)</option><option value="teacher">ครู (Teacher)</option><option value="admin">ผู้ดูแลระบบ (Admin)</option></select>
+      <button class="primary full" id="loginBtn">เข้าสู่เว็บไซต์</button>
+      <p class="tiny">หมายเหตุ: เป็นระบบทดลอง ยังไม่มีการยืนยันตัวตนจริง</p>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
